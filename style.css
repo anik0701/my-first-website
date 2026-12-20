@@ -2,9 +2,19 @@ body{
 background-color:#101827;
 color:white;
 font-family:Arial,sans-serif;
-text-align:center;
   margin:0;
-  padding:0;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.card{
+  background-color:#1e293b;
+  width:80%;
+  max-width:400px;
+  padding:30px;
+  border-radius:15px;
+  text-align:center;
 }
 h1{
 color:#60a5fa;
@@ -14,4 +24,12 @@ color:#60a5fa;
 p{
   color:#cbd5e1;
   font-size:18px;
+}
+button{
+  background-color:#3b82f6;
+  color:white;
+  border:none;
+  padding:12px 25px;
+  border-radius:8px;
+  font-size:16px;
 }
