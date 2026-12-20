@@ -1,9 +1,17 @@
 body{
-backgroud-color:blue;
+backgroud-color:#101827;
 color:white;
 font-family:Arial,sans-serif;
 text-align:center;
+  margin:0;
+  padding:0;
 }
 h1{
-color:orange;
+color:#60a5fa;
+  font-size:36px;
+  margin-top:100px;
+}
+p{
+  color:#cbd5e1;
+  font-size:18px;
 }
